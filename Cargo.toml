@@ -1,0 +1,24 @@
+[package]
+name = "casino-config"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+casino-error  = { workspace = true }
+casino-macros = { workspace = true }
+chrono        = { workspace = true }
+serde         = { workspace = true }
+thiserror     = { workspace = true }
+
+config-file   = "0.2.3"
+
+[features]
+debug   = []
+verbose = []
+portable = []
+
+[lints]
+workspace = true
