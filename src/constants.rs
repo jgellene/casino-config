@@ -253,6 +253,18 @@ pub mod values {
 
     /// Maximum number of columns in an Excel worksheet
     pub const MAX_EXCEL_COLS: usize = 16384; // Excel's maximum
+
+    /// Default lookback period when aggregating flatfiles 
+    /// from most recent date    
+    pub const DEFAULT_LOOKBACK_DAYS: i64 = 200;
+
+    /// Default start date for aggregating flatfiles
+    pub const DEFAULT_FLATFILES_START_STR: &str = "2023-01-01";
+
+    /// Default start date for aggregating flatfiles
+    pub const DEFAULT_FLATFILES_START_DATE: chrono::NaiveDate =
+        chrono::NaiveDate::from_ymd_opt(2023, 1, 1).unwrap();
+
 }
 pub use values::*;
 
